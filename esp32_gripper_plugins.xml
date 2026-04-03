@@ -1,0 +1,9 @@
+<library path="esp32_gripper_driver">
+  <class name="esp32_gripper_driver/Esp32GripperHardware"
+         type="esp32_gripper_driver::Esp32GripperHardware"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>
+      Serial communication hardware interface for ESP32 Gripper.
+    </description>
+  </class>
+</library>
