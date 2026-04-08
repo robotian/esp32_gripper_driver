@@ -47,10 +47,9 @@ private:
   std::string port_name_;
   
   // Storage for ROS 2 Control
-  double hw_position_ = 0.0;
-  double hw_velocity_ = 0.0;
-  double hw_command_position_ = 0.0;
-
+  double hw_gripper_position_ = 0.0;
+  double hw_gripper_velocity_ = 0.0;
+  double hw_gripper_command_ = 0.0;
   // Helper to keep track of commands
   double last_sent_command_ = -999.0;
 
