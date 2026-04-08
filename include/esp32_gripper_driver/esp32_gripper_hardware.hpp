@@ -55,11 +55,11 @@ private:
   double last_sent_command_ = -999.0;
 
   // --- JOINT 2: CUTTER (New) ---
-  double hw_cutter_position_ = 0.4;
+  double hw_cutter_position_ = 0.0;
   double hw_cutter_velocity_ = 0.0;
-  double hw_cutter_command_ = 0.4;
+  double hw_cutter_command_ = 0.0;
   double last_sent_cutter_command_ = -999.0;
-  double actual_arduino_pos_ = 0.7; 
+  
 };
 }  // namespace esp32_gripper_driver
 
